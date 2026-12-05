@@ -28,7 +28,12 @@ namespace pryExamenFinal
 
             Application.Exit();
 
+        }
 
+        private void buscarSocioToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Form formulario = new frmBuscarSocio();
+            formulario.Show();
         }
     }
 }

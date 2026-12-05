@@ -32,9 +32,9 @@
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
             this.sistemaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.sociosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.acercaDelDesarrolladorDelSistemaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.salirToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.sociosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.agregarNnuevosSociosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.buscarSocioToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.consultaDeUnSocioToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -69,6 +69,17 @@
             this.sistemaToolStripMenuItem.Name = "sistemaToolStripMenuItem";
             resources.ApplyResources(this.sistemaToolStripMenuItem, "sistemaToolStripMenuItem");
             // 
+            // acercaDelDesarrolladorDelSistemaToolStripMenuItem
+            // 
+            this.acercaDelDesarrolladorDelSistemaToolStripMenuItem.Name = "acercaDelDesarrolladorDelSistemaToolStripMenuItem";
+            resources.ApplyResources(this.acercaDelDesarrolladorDelSistemaToolStripMenuItem, "acercaDelDesarrolladorDelSistemaToolStripMenuItem");
+            // 
+            // salirToolStripMenuItem
+            // 
+            this.salirToolStripMenuItem.Name = "salirToolStripMenuItem";
+            resources.ApplyResources(this.salirToolStripMenuItem, "salirToolStripMenuItem");
+            this.salirToolStripMenuItem.Click += new System.EventHandler(this.salirToolStripMenuItem_Click);
+            // 
             // sociosToolStripMenuItem
             // 
             this.sociosToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -82,17 +93,6 @@
             this.sociosToolStripMenuItem.Name = "sociosToolStripMenuItem";
             resources.ApplyResources(this.sociosToolStripMenuItem, "sociosToolStripMenuItem");
             // 
-            // acercaDelDesarrolladorDelSistemaToolStripMenuItem
-            // 
-            this.acercaDelDesarrolladorDelSistemaToolStripMenuItem.Name = "acercaDelDesarrolladorDelSistemaToolStripMenuItem";
-            resources.ApplyResources(this.acercaDelDesarrolladorDelSistemaToolStripMenuItem, "acercaDelDesarrolladorDelSistemaToolStripMenuItem");
-            // 
-            // salirToolStripMenuItem
-            // 
-            this.salirToolStripMenuItem.Name = "salirToolStripMenuItem";
-            resources.ApplyResources(this.salirToolStripMenuItem, "salirToolStripMenuItem");
-            this.salirToolStripMenuItem.Click += new System.EventHandler(this.salirToolStripMenuItem_Click);
-            // 
             // agregarNnuevosSociosToolStripMenuItem
             // 
             this.agregarNnuevosSociosToolStripMenuItem.Name = "agregarNnuevosSociosToolStripMenuItem";
@@ -103,6 +103,7 @@
             // 
             this.buscarSocioToolStripMenuItem.Name = "buscarSocioToolStripMenuItem";
             resources.ApplyResources(this.buscarSocioToolStripMenuItem, "buscarSocioToolStripMenuItem");
+            this.buscarSocioToolStripMenuItem.Click += new System.EventHandler(this.buscarSocioToolStripMenuItem_Click);
             // 
             // consultaDeUnSocioToolStripMenuItem
             // 

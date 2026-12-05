@@ -15,6 +15,7 @@ namespace pryExamenFinal
     {
         public frmNuevoSocio()
         {
+
             InitializeComponent();
         }
 
@@ -63,6 +64,9 @@ namespace pryExamenFinal
             ad.CargarBarrios(cmbBarrio);
             ad.CargarActividades(cmbAct);
         }
+
+        
+
     }
     
 }
